@@ -24,4 +24,4 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I grew up in Da Nang, Vietnam, and am now spending my Ph.D. years at National Yang Ming Chiao Tung University in Taiwan. Majored in Computer Science but got attracted to lots of things. I do fun stuff and share my thoughts here. You can find me wandering around Hsinchu. Often get lost and definitely find a way forward. Feel free to contact me if you’d like to know more.
+I grew up in Da Nang, Vietnam, and am now spending my Ph.D. years at National Yang Ming Chiao Tung University in Taiwan. Majored in Computer Science but got attracted to lots of things. I do fun stuff and share my thoughts here. You can find me wandering around Hsinchu. Often get lost but definitely find a way forward. Feel free to contact me if you’d like to know more.
