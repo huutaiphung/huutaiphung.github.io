@@ -1,0 +1,24 @@
+/* Light mode */
+:root {
+  --global-theme-color: #a9c632;
+  --global-hover-color: #a9c632;
+}
+
+/* Dark mode */
+html[data-theme="dark"] {
+  --global-theme-color: #d1f843;
+  --global-hover-color: #d1f843;
+}
+
+.social .contact-icons {
+  font-size: 1.5rem;
+}
+.profile .social {
+  margin-top: 12px;
+  text-align: center;
+}
+
+.publications .author em {
+  font-weight: 700;
+  font-style: normal;
+}
