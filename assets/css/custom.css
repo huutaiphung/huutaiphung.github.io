@@ -22,3 +22,14 @@ html[data-theme="dark"] {
   font-weight: 700;
   font-style: normal;
 }
+
+/* CV entries use a date column instead of an outer list marker. */
+.cv ul.list-group {
+  list-style: none;
+  padding-left: 0;
+}
+
+.cv ul.list-group > li.list-group-item {
+  display: block;
+  list-style: none;
+}
