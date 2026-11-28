@@ -6,7 +6,7 @@ subtitle: >
   <p> Contact: taiphung.ee12@nycu.edu.tw </p>
 profile:
   align: right
-  image: prof_pic.jpg
+  image: prof_pic_full.jpg
   image_circular: false # crops the image to make it circular
   more_info: 
 
