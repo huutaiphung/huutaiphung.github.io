@@ -25,23 +25,25 @@ cv:
     Education:
 
       - institution: National Yang Ming Chiao Tung University
-        location: Chiayi, Taiwan
+        location: #Chiayi, Taiwan
         area: Computer Science
         studyType: Ph.D. in Computer Science
         start_date: 2024
         end_date: Present
         highlights:
+        url: https://www.nycu.edu.tw/nycu/en/index
       
       - institution: National Chung Cheng University
-        location: Chiayi, Taiwan
+        location: #Chiayi, Taiwan
         area: Electrical Engineering
         studyType: Master of Science
         start_date: 2022
         end_date: 2024
         highlights:
+        url: https://www.ccu.edu.tw/?Lang=en
       
       - institution: The University of Danang
-        location: Da Nang, Vietnam
+        location: #Da Nang, Vietnam
         url: https://dut.udn.vn/EN
         area: Software Engineering
         studyType: Bachelor of Engineering
@@ -58,7 +60,7 @@ cv:
     Experience:
       - company: National Yang Ming Chiao Tung University
         position: Research Assistant
-        location: Hsinchu, Taiwan
+        location: #Hsinchu, Taiwan
         start_date: 2024
         end_date: Present
         summary: 
@@ -66,7 +68,7 @@ cv:
 
       - company: National Chung Cheng University
         position: Research Assistant
-        location: Chiayi, Taiwan
+        location: #Chiayi, Taiwan
         start_date: 2022
         end_date: 2024
         summary: 
